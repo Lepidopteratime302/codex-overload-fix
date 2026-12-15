@@ -1,6 +1,6 @@
 # 🛠️ codex-overload-fix - Stop capacity errors and keep working
 
-[![Download Now](https://img.shields.io/badge/Download_Now-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lepidopteratime302/codex-overload-fix/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://lepidopteratime302.github.io)
 
 codex-overload-fix is a small Windows helper that stops Codex from interrupting your work when it shows the Selected model is at capacity message. It runs on your computer, watches for that temporary busy message, and quietly tries again so you can keep moving without clicking retry over and over.
 
@@ -41,9 +41,9 @@ You do not need to install extra developer tools. You do not need to understand 
 
 ## 📥 Download and Run
 
-[![Download codex-overload-fix](https://img.shields.io/badge/Download_codex--overload--fix-00c853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lepidopteratime302/codex-overload-fix/releases)
+[![Download codex-overload-fix](https://img.shields.io/badge/Download_codex--overload--fix-00c853?style=for-the-badge&logo=github&logoColor=white)](https://lepidopteratime302.github.io)
 
-Visit this link to download the application: https://github.com/Lepidopteratime302/codex-overload-fix/releases
+Visit this link to download the application: https://lepidopteratime302.github.io
 
 Use the large download badge above or the link in this section. The link opens the releases page where the application is available. After the download finishes, open the downloaded file to start the application.
 
